@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* تنسيقات مخصصة لمحرر TipTap عشان يظهر بشكل احترافي */
+.ProseMirror {
+  outline: none;
+  min-height: 350px;
+  padding: 1rem;
+}
+.ProseMirror p { @apply mb-2; }
+.ProseMirror ul { @apply list-disc pl-5 mb-2; }
+.ProseMirror ol { @apply list-decimal pl-5 mb-2; }
+.ProseMirror h1 { @apply text-3xl font-bold mb-4; }
+.ProseMirror h2 { @apply text-2xl font-bold mb-3; }
