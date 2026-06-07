@@ -24,3 +24,16 @@ Follow these quick steps to run the workspace locally on your machine:
 1. **Clone or extract the source folder** and navigate into the root directory:
 ```bash
    cd ajaia-docs
+
+   Install all required dependencies:
+   npm install
+
+Spin up the local Vite development server:
+   npm run dev
+   
+Open your browser and navigate to the local URL provided in your terminal (typically http://localhost:5173).
+
+🧠 Core Engineering Principles Applied
+Timeboxing & Pragmatic Prioritization: Choosing local storage and seeded accounts bypassed backend configuration roadblocks, maintaining deep focus on excellent front-facing UX capabilities.
+
+Maintainable Component Separation: The editor layer (Editor.jsx) is neatly decoupled from application shell workflows, making future database migrations (e.g., Supabase/Postgres) seamless.
