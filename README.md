@@ -1,16 +1,26 @@
-# React + Vite
+# Ajaia Docs - AI-Native Lightweight Document Editor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight, collaborative-ready responsive document editor built with React, Vite, Tailwind CSS, and TipTap. This project simulates full-stack user access and real-time environment persistence locally using high-leverage product engineering concepts.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo URL
+Check out the live deployment here: (https://ajaia-docs-taupe.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features Implemented
+1. **Rich-Text Document Editing:** Powered by TipTap. Supports Bold, Italic, Underline, Heading 1, Heading 2, Bulleted Lists, and Ordered Lists.
+2. **Document Management:** Create new documents, dynamically rename them, and switch documents instantly.
+3. **File Upload & Parsing:** Users can click to upload any raw `.txt` or `.md` file, which automatically parses and injects into a newly generated document draft.
+4. **Granular Simple Sharing Model:** Simulates full-stack ownership permissions. An owner can share a document with a seeded guest.
+5. **Seeded Identity Switching Engine:** Built-in top-navigation user dropdown allowing reviewers to seamlessly toggle between `Nariman (Owner)` and `Reviewer (Guest)` to instantly test document access segregation without authentication overhead.
+6. **State Persistence:** Automatic local synchronization utilizing `localStorage` to ensure zero data loss on browser refreshes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Local Setup and Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these quick steps to run the workspace locally on your machine:
+
+1. **Clone or extract the source folder** and navigate into the root directory:
+```bash
+   cd ajaia-docs
